@@ -1,0 +1,1 @@
+{"variants": {"facing=north": {"model": "missabloco:block/calice", "y": 0}, "facing=east": {"model": "missabloco:block/calice", "y": 90}, "facing=south": {"model": "missabloco:block/calice", "y": 180}, "facing=west": {"model": "missabloco:block/calice", "y": 270}}}

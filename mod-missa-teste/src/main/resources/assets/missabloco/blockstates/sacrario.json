@@ -1,0 +1,1 @@
+{"variants": {"facing=north": {"model": "missabloco:block/sacrario", "y": 0}, "facing=east": {"model": "missabloco:block/sacrario", "y": 90}, "facing=south": {"model": "missabloco:block/sacrario", "y": 180}, "facing=west": {"model": "missabloco:block/sacrario", "y": 270}}}
